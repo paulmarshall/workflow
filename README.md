@@ -57,8 +57,8 @@ Clients include:
   - allows flows to be easily loaded on command line
 
 Entry point is the "server". This can run in several modes:
-- server standalone = runs all the key services
-- server <service> = runs a specific service
-- server standalone <flow> = run all the key services and automatically loads the specified flow file
+- `server standalone` = runs all the key services
+- `server <service>` = runs a specific service
+- `server standalone <flow>` = run all the key services and automatically loads the specified flow file
 
    
